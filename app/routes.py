@@ -26,7 +26,7 @@ def favicon():
 
 @app.route('/logo.svg')
 def logo():
-    return send_from_directory(os.path.join(app.root_path, '../static'), 'favicon.svg', mimetype='image/svg+xml')
+    return send_from_directory(os.path.join(app.root_path, '../static'), 'logo.svg', mimetype='image/svg+xml')
 
 @app.route('/magnymph.png')
 def magnymph():
